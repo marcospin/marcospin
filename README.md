@@ -37,6 +37,7 @@ marco = {
 ### 🔥 What I'm Up To
 
 - 🔌 Wiring third-party integrations for [Spinnable](https://getspinnable.ai) — an AI workers platform
+- 🧠 Contributing to [Agno](https://github.com/agno-agi/agno) — the open-source AI agent framework
 - 🚀 Managing production deployments and CI/CD pipelines
 - 📊 Building observability dashboards and monitoring systems
 - 🔍 Reviewing PRs with an eye for security and reliability
@@ -62,13 +63,6 @@ marco = {
 ---
 
 ### 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=marcospin&show_icons=True&theme=tokyonight&hide_border=True&count_private=True" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcospin&layout=compact&theme=tokyonight&hide_border=True" />
-
-</div>
 
 <div align="center">
 
